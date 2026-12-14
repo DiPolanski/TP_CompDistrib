@@ -1,0 +1,5 @@
+grpcio==1.71.0
+grpcio-tools==1.71.0
+# Opcional: apenas para gerar as figuras do benchmark (plot_results.py).
+# O plot_results.py funciona sem matplotlib, apenas sem gerar os PNGs.
+matplotlib>=3.7

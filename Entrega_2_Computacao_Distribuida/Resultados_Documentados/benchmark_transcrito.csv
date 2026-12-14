@@ -1,0 +1,11 @@
+﻿cenario;modo;workers;tempo_s;throughput_H_s;speedup_publicado;speedup_calculado_pelos_tempos;fonte
+localhost;single;1;17,23;694831;1,00;1,00;Artigo, tabela 2
+localhost;distribuido;1;31,86;259609;0,54;0,54;Artigo, tabela 2
+localhost;distribuido;2;22,89;401788;0,75;0,75;Artigo, tabela 2
+localhost;distribuido;3;21,16;460864;0,81;0,81;Artigo, tabela 2
+localhost;distribuido;4;16,66;571316;1,03;1,03;Apresentacao, slide 7 (ausente na tabela 2 do artigo)
+LAN;single;1;17,23;685742;1,00;1,00;Artigo, tabela 3
+LAN;distribuido;1;30,95;263547;0,57;0,56;Artigo, tabela 3
+LAN;distribuido;2;21,91;390879;0,74;0,79;Artigo, tabela 3
+LAN;distribuido;3;17,81;492759;0,82;0,97;Artigo, tabela 3
+LAN;distribuido;4;15,26;562427;1,02;1,13;Artigo, tabela 3
